@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vo's Kitchen Menu</title>
+  <style>
+    :root {
+      --green: #244b22;
+      --pink: #d96f6b;
+      --cream: #fff3df;
+      --light: #fffaf0;
+      --gold: #d7b46a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(217,111,107,.18), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(36,75,34,.15), transparent 30%),
+        var(--cream);
+      color: var(--green);
+    }
+    header {
+      text-align: center;
+      padding: 30px 18px 14px;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 9vw, 76px);
+      color: var(--green);
+      line-height: 1;
+    }
+    .ribbon {
+      display: inline-block;
+      margin-top: 14px;
+      background: var(--pink);
+      color: white;
+      padding: 10px 28px;
+      border-radius: 999px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+    main {
+      width: min(980px, 94vw);
+      margin: 0 auto;
+      padding-bottom: 34px;
+    }
+    .hero {
+      background: rgba(255,250,240,.82);
+      border: 2px solid rgba(215,180,106,.55);
+      border-radius: 28px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin: 8px auto 18px;
+      max-width: 620px;
+    }
+    .buttons {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    a.button {
+      background: var(--pink);
+      color: white;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 13px 18px;
+      font-weight: 800;
+      box-shadow: 0 5px 14px rgba(217,111,107,.25);
+    }
+    a.button.secondary {
+      background: var(--green);
+    }
+    .posters {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      margin-top: 22px;
+    }
+    .poster-card {
+      background: var(--light);
+      border: 2px solid rgba(215,180,106,.55);
+      border-radius: 26px;
+      padding: 12px;
+      box-shadow: 0 10px 26px rgba(0,0,0,.12);
+    }
+    .poster-card h2 {
+      margin: 8px 0 12px;
+      color: var(--pink);
+      font-size: 26px;
+    }
+    img.poster {
+      width: 100%;
+      display: block;
+      border-radius: 18px;
+    }
+    .info {
+      margin-top: 22px;
+      display: grid;
+      gap: 12px;
+      grid-template-columns: 1fr;
+    }
+    .info div {
+      background: rgba(255,250,240,.82);
+      border: 2px dashed rgba(217,111,107,.55);
+      border-radius: 20px;
+      padding: 16px;
+      font-weight: 700;
+    }
+    footer {
+      text-align: center;
+      padding: 18px;
+      color: var(--green);
+      font-weight: 700;
+    }
+    @media (min-width: 860px) {
+      .posters { grid-template-columns: 1fr 1fr; align-items: start; }
+      .info { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .payment-box {
+      margin-top: 22px;
+      background: rgba(255,250,240,.9);
+      border: 2px solid rgba(217,111,107,.55);
+      border-radius: 24px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 8px 22px rgba(0,0,0,.08);
+    }
+    .payment-box h2 {
+      color: var(--pink);
+      margin: 0 0 8px;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Vo's Kitchen</h1>
+    <div class="ribbon">MENU • CONTACT • ORDER</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p>Homemade Vietnamese desserts, drinks, snacks, and party trays. Message us on Instagram to order.</p>
+      <div class="buttons">
+        <a class="button" href="https://www.instagram.com/vo.kitchen/">Message on Instagram</a>
+        <a class="button secondary" href="sms:5105986199">Text 510-598-6199</a>
+      </div>
+    </section>
+
+    <section class="payment-box">
+      <h2>Pay Online</h2>
+      <p>Use our secure Stripe payment link after placing your order.</p>
+      <a class="button" href="https://buy.stripe.com/4gMfZa9Xg5Zy83n6D1aEE00">Pay with Stripe</a>
+    </section>
+
+    <section class="posters">
+      <div class="poster-card">
+        <h2>Contact Information</h2>
+        <img class="poster" src="contact.jpeg" alt="Vo's Kitchen contact information poster">
+      </div>
+      <div class="poster-card">
+        <h2>Menu</h2>
+        <img class="poster" src="menu.jpeg" alt="Vo's Kitchen menu poster">
+      </div>
+    </section>
+
+    <section class="info">
+      <div>📍 Pick up in Fremont</div>
+      <div>🚗 Delivery available for larger orders</div>
+      <div>💵 Venmo & Zelle accepted</div>
+    </section>
+  </main>
+
+  <footer>
+    Thank you for supporting our small business! ♡
+  </footer>
+</body>
+</html>
